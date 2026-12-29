@@ -1,4 +1,4 @@
-
+// Joesphine korlekie | 22480620 | Question 1 | AI-assisted study reference
 public class WalletTest {
     private static void check(String label, boolean result) {
         if (!result) throw new AssertionError(label);

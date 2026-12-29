@@ -1,4 +1,4 @@
-
+// Joesphine korlekie | 22480620 | Question 1 | AI-assisted study reference
 public class MoMoWallet {
     private String ownerName;
     private final String phoneNumber;
